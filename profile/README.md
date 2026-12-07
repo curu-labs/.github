@@ -6,6 +6,8 @@
 
 **Curu Labs** 专注于构建可控、可审计、面向真实软件工程的 **AI Agent 产品与基础设施**。
 
+🌐 **官方网站与在线岗位集市：[https://curu-labs.github.io](https://curu-labs.github.io)**（可在线交互预览工作流、浏览搜索岗位包并一键下载导入）
+
 ## 项目一览
 
 | 仓库 | 定位 | 简介 |
