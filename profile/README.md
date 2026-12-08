@@ -12,11 +12,12 @@
 
 | 项目 / 仓库 | 定位 | 状态 | 简介 |
 | :--- | :--- | :---: | :--- |
-| **[vbot](https://github.com/curu-labs/vbot)** | **7×24 轻办公云电脑与团队工作台** | 🟢 已上线 | 可自托管的桌面（Tauri 2）与 Web 工作台。每位用户配备专属持久化轻办公云电脑（文档、浏览器接管、飞书与外部系统协同），并可将研发任务一键派发至 `vcoder-cloud`。 |
-| **[vcoder-cloud](https://github.com/curu-labs/vcoder-cloud)** | **基于 K8s Coder 的云端编程控制面** | 🟢 已上线 | 复用成熟 Go SWE Agent Core 与权威 Rust `vcoder-runner` 执行引擎，按需唤醒开发者常驻 K8s Coder 工作区，在物理锁定的独立 Git Worktree 内完成编码、单测与 PR 提审，支持一键跳转 Coder Web IDE / VS Code。 |
+| **[vbot-app](https://github.com/curu-labs/vbot-app)** | **VBot 跨平台桌面工作台客户端** | 🟢 已上线 | 基于 Tauri 2 + React 19 + 内嵌本地 Rust `vcoder-runner` 的原生桌面工作台，汇聚 AI 同事花名册、全局审批收件箱、交付物视图与云桌面人工接管。 |
+| **[vbot-controld](https://github.com/curu-labs/vbot-controld)** | **7×24 轻办公 AI 同事纯 Go 控制面** | 🟢 已上线 | 100% 纯 Go 无状态办公协同控制面（`bot-controld`）及云电脑伴生守护（`provisionerd`、`vm-browserd`），负责记忆、定时自唤醒、飞书协同、AES-256-GCM 凭据金库与持久轻办公云电脑调度。 |
+| **[vcoder-cloud](https://github.com/curu-labs/vcoder-cloud)** | **基于 K8s Coder 的云端编程控制面** | 🟢 已上线 | 托管 Go SWE Agent Core（`vcoder-cloudd`）与权威 Rust `vcoder-runner` 执行引擎，按需唤醒开发者常驻 K8s Coder 工作区，在物理锁定的独立 Git Worktree 内完成编码、单测与 PR 提审，支持一键跳转 Coder Web IDE / VS Code。 |
+| **[vbot-hub](https://github.com/curu-labs/vbot-hub)** | **声明式岗位包、技能与 MCP 集市** | 🟢 已上线 | 沉淀官方与社区维护的 `vcoderbot.grok/1` 角色模板（8 款）、标准化 `Skills` SOP（9 篇）与预置 `MCP` 应用目录 JSON（9 款），支持工作台与控制面一键同步复用。 |
+| **[vbot-deploy](https://github.com/curu-labs/vbot-deploy)** | **双层云工作区镜像与集群编排** | 🟢 已上线 | 维护 K8s Coder `coder_script` 自启动模块、纯化控制面与每用户轻办公云电脑镜像、Docker Compose 编排及 Kubernetes 沙箱隔离清单。 |
 | **`vcoder`** | **终端 CLI 与 IDE 自主编程副驾** | ⏳ 即将迁入 | 运行于终端（CLI）与 VSCode 内的实时工程 Agent。具备全库检索、Plan-First 规划、行级 Diff 审查、检查点一键回退与原生 MCP 扩展。 |
-| **[vbot-hub](https://github.com/curu-labs/vbot-hub)** | **声明式岗位包与技能集市** | 🟢 已上线 | 沉淀官方与社区维护的 `vcoderbot.grok/1` 角色模板与标准化 `Skills` SOP，支持工作台一键导入复用。 |
-| **[vbot-deploy](https://github.com/curu-labs/vbot-deploy)** | **双层云工作区镜像与集群编排** | 🟢 已上线 | 维护 K8s Coder `coder_script` 自启动模块、每用户轻办公持久云电脑镜像、Docker Compose 编排与 Kubernetes 沙箱隔离清单。 |
 | **`vcoder-plugins` / `obsidian-vcoder` / `releases`** | **扩展插件与全平台发行源** | ⏳ 规划迁入 | 官方扩展插件集、Obsidian 协同编程插件，以及跨平台签名二进制与一键安装脚本分发源。 |
 
 ## 工程原则
